@@ -16,4 +16,4 @@
 8. npm run placement-ng-build
 9. docker-compose build candidate placement
 10. docker-compose up -d candidate placement
-11. Insert Mongo and Neo4j dump
+11. Insert Mongo and Neo4j Dump
