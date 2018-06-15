@@ -1,4 +1,4 @@
-# steps to follow if any changes made in UI and changes to reflect in UAT environment
+# Steps to follow if any changes made in UI and changes to reflect in UAT environment
 
     rm -rf webclient/candidate/node_modules (in samarthyaPlatform)
 
