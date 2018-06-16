@@ -22,3 +22,8 @@ There are 4 Repositories that together contain the UI as well as the backend for
 ### samarthyaWebcomponents
 
 - consists of UI components that are common to both candidate and placement portal
+
+### samarthyaPlatform
+
+- consists of backend work
+- both candidate and placement portal has to be run from this repo
