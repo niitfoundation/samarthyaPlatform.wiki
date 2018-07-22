@@ -25,4 +25,5 @@
 
 #### Server 
 
-- 
+- contains all the server related files 
+- ##### API 
