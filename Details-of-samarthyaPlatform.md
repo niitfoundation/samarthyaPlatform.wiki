@@ -25,5 +25,6 @@
 
 #### Server 
 
-- contains all the server related files 
-- ##### API 
+- contains all the server related files  
+- ##### API - Contains all the API's required for the application to run
+          
