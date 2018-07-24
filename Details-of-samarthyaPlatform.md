@@ -26,5 +26,34 @@
 #### Server 
 
 - contains all the server related files  
-- ##### API - Contains all the API's required for the application to run
+
+##### API 
+- Contains all the API's required for the application to run
+- every module has four files controller(indexing services for neo4j also), router, index.js and spec.js(testing) files 
+- analysisFeeder - contains kafka related API's
+- authenticateToken - contains authToken related API's
+- authentication - contains authentication related API's
+- candidates - consists of candidate related API's (eg. - registration etc.)
+- candidateSearch - API's related to search feature in placement portal
+- centres - API's related to various centres that are available
+- common - consists of appConstants(contains constants used in the app) and graphConstants(Constants for neo4j graph) files 
+- coordinators - API's related to coordinators
+- core - API for kafka connection
+- emailUtil - API's related for sending email for verification 
+- jobRoles - API's related to jobRoles
+- languages - API's related to languages
+- locations - API's related to locations
+- mongoData - API's related to mongo database (adding data)
+- neo4jcon - API's related to creating neo4j instance
+- professions - API's related to professions 
+- profile - API's related to profiles(mongoDB) of candidates and coordinators
+- profileImport - API's related to import feature available for coordinators
+- qualifications - API's related to qualifications
+- resources - API's related to section config of users of application
+- samarthReports - API's related to the graph in coordinator portal
+- skills - API's related to skills section
+- users - API's related to users (registration etc.)
+- index.js
+
+##### profileAnalyse 
           
