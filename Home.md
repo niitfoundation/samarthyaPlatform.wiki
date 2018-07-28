@@ -12,4 +12,7 @@
 - consists of JSON structure supported for import profile feature in coordinator portal
 - also contains website link to create duplicates of a particular JSON structure
 
-#### Samarthya 
+#### Samarthya Intro
+- brief introduction to samarthya
+
+#### 
