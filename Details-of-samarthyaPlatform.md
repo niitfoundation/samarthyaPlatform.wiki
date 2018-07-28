@@ -64,5 +64,5 @@
 - this module is a feature of coordinator portal where we can import profiles that are served in JSON format.
 
 ##### Services
-- this is the _'`main`'_ module where the routes and services that are important to run the Application are written
+- this is the _`main`_ module where the routes and services that are important to run the Application are written
 
