@@ -56,4 +56,13 @@
 - index.js
 
 ##### profileAnalyse 
-          
+- this section consists of functionalities with their graphmodel files which contain the neo4j indexing services
+- every module consists of four files analyser, graphmodel, graphmodel.spec,spec file
+- the modules are jobPreference, personalInfoSection, placementHistorySection, projectSection, qualificationSection, skillsSection, userRegistration and workExperience. These modules collect information from the candidate and index them in neo4j graph database.
+
+##### profileImportModule
+- this module is a feature of coordinator portal where we can import profiles that are served in JSON format.
+
+##### Services
+- this is the _`main`_ module where the routes and services that are important to run the Application are written
+
