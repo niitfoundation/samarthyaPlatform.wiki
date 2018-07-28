@@ -18,4 +18,8 @@
 #### Steps for deploying Application on a VM
 - all the steps involved for application deployment
 
-#### 
+#### When made changes in the backend dealing with UAT environment
+- steps to inculcate changes made in the backend in the samarthyaPlatform repo
+
+#### When made changes in the UI dealing with UAT environment
+- steps to inculcate changes made in the UI in the samarthyaCandidate or samarthyaPlacement repo
