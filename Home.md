@@ -15,4 +15,7 @@
 #### Samarthya Intro
 - brief introduction to samarthya
 
+#### Steps for deploying Application on a VM
+- all the steps involved for application deployment
+
 #### 
