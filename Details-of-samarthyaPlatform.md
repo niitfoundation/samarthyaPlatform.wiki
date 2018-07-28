@@ -66,3 +66,21 @@
 ##### Services
 - this is the _`main`_ module where the routes and services that are important to run the Application are written
 
+#### Services
+- this directory contains the services to run all the profile Analyzers like JobPreference, PersonalInfoSection etc.
+
+#### Webclient
+- this directory contains candidate and placement build files, node modules, e2e's, webclient/src folders
+- webclient/src folder further contains app, assets and environment folders and the dom file to run candidate portal, theme files etc.
+- this directory also contains package.json file, tslint files 
+
+#### Dockerfile and docker-compose.yml file
+
+- these files help in keeping docker container configurations
+- Dockerfile helps in building every docker container
+- docker-compose.yml file contains configurations for every docker container for all the micro-services.
+
+#### Package.json file
+- this is the main package.json file for the app
+
+
