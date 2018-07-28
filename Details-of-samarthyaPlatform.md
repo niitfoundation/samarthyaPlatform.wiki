@@ -71,7 +71,7 @@
 
 #### Webclient
 - this directory contains candidate and placement build files, node modules, e2e's, webclient/src folders
-- webclient/src folder further contains app, assets and environment folders and the dom file to run candidate portal, theme files etc.
+- webclient/src folder further contains app, assets and environment folders and the dom file to run candidate and coordinator portals and theme files etc.
 - this directory also contains package.json file, tslint files 
 
 #### Dockerfile and docker-compose.yml file
