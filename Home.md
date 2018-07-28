@@ -13,7 +13,7 @@
 - also contains website link to create duplicates of a particular JSON structure
 
 #### Samarthya Intro
-- brief introduction to samarthya
+- a brief introduction to samarthya
 
 #### Steps for deploying Application on a VM
 - all the steps involved for application deployment
